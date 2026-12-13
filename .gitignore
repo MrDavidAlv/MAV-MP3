@@ -1,0 +1,11 @@
+# build output
+build/
+__pycache__/
+*.pyc
+
+# your own firmware dump, flash backups and generated firmware patches: never published
+private/
+
+# third-party tools and the Python environment, installed locally (see docs/FLASHING.md)
+third_party/
+.venv

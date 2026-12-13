@@ -1,0 +1,2 @@
+# Python packages needed by the build and flashing tools (tools/*.py)
+capstone>=5.0
